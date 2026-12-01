@@ -24,7 +24,7 @@ Final-year B.Tech CSE undergraduate at BIT Mesra (2027) targeting Software Devel
 | [Cypherdon](https://github.com/HarshwardhanBhaskar/Cypherdon) | Async vetting pipeline (`<180 ms` HTTP 202 vs `~15 s` blocking), `10`-thread `CountDownLatch`-verified double-entry ledger, `TenantFilter` isolation, `<50 ms` p95 FastAPI ops, `13/13` Pytest | Java 21 · Spring Boot · FastAPI · PostgreSQL · Prometheus |
 | [AIEN](https://github.com/HarshwardhanBhaskar/AIEN) | Event-driven transaction engine with transactional outbox (`SKIP LOCKED`), lexicographical `FOR UPDATE` locking, Redis idempotency, mTLS gRPC, and SHA-256 audit ledger | Go · gRPC · NATS JetStream · PostgreSQL · Redis |
 | [attoflow-hft](https://github.com/HarshwardhanBhaskar/attoflow-hft) | Limit order book core and deterministic `.hbr` market event replay runner with price-time queue-position modeling | C++20 · Rust · TypeScript · Python |
-| [EmployeeMonitoring](https://github.com/HarshwardhanBhaskar/EmployeeMonitoring) | Edge CV attendance & safety monitoring (JSPL internship) — OpenCV/DeepFace face verification (`100+` benchmarked events) and deduplicated Twilio SMS alerts | Python · OpenCV · DeepFace · Twilio |
+| [JSP-Employee-Monitoring](https://github.com/HarshwardhanBhaskar/JSP-Employee-Monitoring-System) | Edge CV attendance & safety monitoring (JSPL internship) — OpenCV/DeepFace face verification (`100+` benchmarked events) and deduplicated Twilio SMS alerts | Python · OpenCV · DeepFace · Twilio |
 
 ### Links
 
